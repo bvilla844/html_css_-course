@@ -1,0 +1,30 @@
+body {
+    background-color: slategray;
+}
+h1 {
+    color: tomato;
+}
+
+#p1{
+    color: tomato;
+}
+
+#p2{
+    color: rgb(102, 200, 200);
+}
+
+#p3{
+    color: #59ff;
+}
+
+#p4{
+    color:rgba(112, 106, 110, 0.74)
+}
+
+.odd{
+    background-color: antiquewhite;
+}
+
+.even{
+    background-color: aquamarine;
+}

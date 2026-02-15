@@ -1,0 +1,30 @@
+body {
+    background-color: black;
+}
+h1 {
+    color: magenta;
+}
+
+#p1{
+    color: red;
+}
+
+#p2{
+    color: blue;
+}
+
+#p3{
+    color: yellow;
+}
+
+#p4{
+    color:greenyellow
+}
+
+.odd{
+    background-color: antiquewhite;
+}
+
+.even{
+    background-color: aquamarine;
+}

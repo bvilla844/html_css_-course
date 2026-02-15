@@ -1,0 +1,13 @@
+h1::first-letter{
+    font-size: 2em;
+    font-style: italic;
+}
+
+p::first-line{
+    background-color: yellow;
+}
+
+p::selection{
+    color: aquamarine;
+    background-color: grey;
+}
